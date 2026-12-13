@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سلة المشتريات | VIGIL</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+
+<!-- Announcement Bar -->
+<div class="announcement-bar">
+
+    <div class="announcement-item">
+        <span class="offer-icon">🔥</span>
+        <span>خصم خاص 30% لسائقي النقل الثقيل</span>
+    </div>
+
+    <div class="announcement-divider"></div>
+
+    <div class="announcement-item">
+        <span class="offer-icon">🚚</span>
+        <span>شحن مجاني لأول عملية شراء</span>
+    </div>
+
+</div>
+
+
+<header class="navbar">
+    <a href="index.html" class="logo">
+        <img src="assets/vigil-logo.png" alt="VIGIL">
+    </a>
+
+    <nav class="nav-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="index.html#features">المميزات</a>
+        <a href="index.html#product">المنتج</a>
+        <a href="contact.html">تواصل معنا</a>
+    </nav>
+
+    <a href="cart.html" class="cart-icon">
+        🛒
+        <span id="cart-count">0</span>
+    </a>
+</header>
+
+<section class="page-banner">
+    <h1>سلة المشتريات</h1>
+    <p>راجع طلبك واستعد لتجربة VIGIL.</p>
+</section>
+
+<main class="cart-page">
+
+    <div class="cart-container">
+
+        <section class="cart-items-box">
+            <h2>منتجاتك</h2>
+
+            <div id="cart-items">
+                <!-- المنتجات تظهر هنا تلقائياً -->
+            </div>
+        </section>
+
+        <aside class="order-summary">
+            <h2>ملخص الطلب</h2>
+
+            <div class="summary-row">
+                <span>عدد المنتجات</span>
+                <span id="cart-quantity">0</span>
+            </div>
+
+            <div class="summary-row">
+                <span>المجموع</span>
+                <span id="subtotal">0 جنيه</span>
+            </div>
+
+            <div class="summary-row">
+                <span>خصم السائقين (30%)</span>
+                <span id="discount">0 جنيه</span>
+            </div>
+
+            <div class="summary-row">
+                <span>الشحن</span>
+                <span id="shipping-cost">0 جنيه</span>
+            </div>
+
+            <hr>
+
+            
+<div class="driver-discount-box">
+    <h3>خصم سائقي النقل الثقيل 🚛</h3>
+
+    <p>أدخل كود الخصم الخاص بك للحصول على خصم 30%.</p>
+
+    <input
+        type="text"
+        id="driver-code"
+        placeholder="أدخل كود الخصم"
+    >
+
+    <button type="button" id="apply-driver-code">
+        تطبيق الكود
+    </button>
+
+    <p id="driver-code-message"></p>
+</div>
+
+
+            <div class="summary-row total-row">
+                <strong>الإجمالي</strong>
+                <strong id="total">0 جنيه</strong>
+            </div>
+
+            <button class="main-btn checkout-btn" id="confirm-order">
+                 تأكيد الطلب
+            </button>
+
+            <a href="index.html#product" class="continue-shopping">
+                متابعة التسوق
+            </a>
+
+        </aside>
+
+    </div>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-content">
+        <div>
+            <h2>VIGIL</h2>
+            <p>تقنية ذكية لحياة أكثر وعيًا.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="privacy.html">سياسة الخصوصية</a>
+            <a href="terms.html">شروط الاستخدام</a>
+            <a href="contact.html">تواصل معنا</a>
+        </div>
+    </div>
+
+    <div class="copyright">
+        جميع الحقوق محفوظة © 2026 VIGIL
+    </div>
+</footer>
+
+</body>
+</html>

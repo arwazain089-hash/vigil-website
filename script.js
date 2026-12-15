@@ -13,9 +13,7 @@ let cart = JSON.parse(localStorage.getItem("vigilCart")) || [];
 let freeShippingUsed =
     localStorage.getItem("vigilFreeShippingUsed") === "true";
 
-let driverDiscountApplied =
-    localStorage.getItem("vigilDriverDiscountApplied") === "true";
-
+let driverDiscountApplied = false;
 // Product Information
 const product = {
     id: "wakeup-clip",
@@ -105,14 +103,8 @@ if (applyCodeButton) {
 
         const enteredCode = codeInput.value.trim().toUpperCase();
 
-        if (enteredCode === DRIVER_CODE) {
-
-            driverDiscountApplied = true;
-
-            localStorage.setItem(
-                "vigilDriverDiscountApplied",
-                "true"
-            );
+       if (enteredCode === DRIVER_CODE) {
+    driverDiscountApplied = true;
 
             message.textContent =
                 "تم تفعيل خصم سائقي النقل الثقيل بنجاح! 🎉";
@@ -123,9 +115,6 @@ if (applyCodeButton) {
 
             driverDiscountApplied = false;
 
-            localStorage.removeItem(
-                "vigilDriverDiscountApplied"
-            );
 
             message.textContent =
                 "كود الخصم غير صحيح. يرجى المحاولة مرة أخرى.";
